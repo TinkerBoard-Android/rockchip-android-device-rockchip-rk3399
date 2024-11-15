@@ -16,12 +16,9 @@ genfscon sysfs /devices/platform/ff650400.vdpu/wakeup   u:object_r:sysfs_wakeup:
 genfscon sysfs /devices/platform/ff660000.rkvdec/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff680000.rga/wakeup    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff770000.syscon/ff770000.syscon:usb2-phy@e460/extcon   u:object_r:sysfs_extcon:s0
-genfscon sysfs /devices/platform/gpio-keys/wakeup       u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/usb@fe800000/fe800000.dwc3/wakeup      u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/usb@fe900000/fe900000.dwc3/wakeup      u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/virtual/power_supply/test_ac    u:object_r:sysfs_batteryinfo:s0
-genfscon sysfs /devices/virtual/power_supply/test_ac/wakeup9    u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/virtual/power_supply/test_battery       u:object_r:sysfs_batteryinfo:s0
-genfscon sysfs /devices/virtual/power_supply/test_battery/wakeup10      u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/virtual/power_supply/test_usb   u:object_r:sysfs_batteryinfo:s0
-genfscon sysfs /devices/virtual/power_supply/test_usb/wakeup11  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fe330000.sdhci                                                     u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/ff940000.hdmi/extcon                                   u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/fec00000.dp/extcon                                     u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff940000.hdmi/uevent   u:object_r:sysfs_extcon:s0
