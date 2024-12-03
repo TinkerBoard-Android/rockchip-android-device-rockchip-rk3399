@@ -22,3 +22,11 @@ genfscon sysfs /devices/platform/fe330000.sdhci                                 
 genfscon sysfs /devices/platform/ff940000.hdmi/extcon                                   u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/fec00000.dp/extcon                                     u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/ff940000.hdmi/uevent   u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/fe3e0000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe800000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe3a0000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe900000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe3c0000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe380000.usb            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/usb@fe900000            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/usb@fe800000            u:object_r:sysfs_net:s0
