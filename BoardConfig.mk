@@ -28,11 +28,19 @@ TARGET_CPU_ABI2 :=
 TARGET_CPU_VARIANT := cortex-a53
 TARGET_CPU_SMP := true
 
-TARGET_2ND_ARCH := arm
-TARGET_2ND_ARCH_VARIANT := armv7-a-neon
-TARGET_2ND_CPU_ABI := armeabi-v7a
-TARGET_2ND_CPU_ABI2 := armeabi
-TARGET_2ND_CPU_VARIANT := cortex-a15
+ifeq ($(DEVICE_IS_64BIT_ONLY), true)
+    TARGET_2ND_ARCH :=
+    TARGET_2ND_ARCH_VARIANT :=
+    TARGET_2ND_CPU_ABI :=
+    TARGET_2ND_CPU_ABI2 :=
+    TARGET_2ND_CPU_VARIANT :=
+else
+    TARGET_2ND_ARCH := arm
+    TARGET_2ND_ARCH_VARIANT := armv7-a-neon
+    TARGET_2ND_CPU_ABI := armeabi-v7a
+    TARGET_2ND_CPU_ABI2 := armeabi
+    TARGET_2ND_CPU_VARIANT := cortex-a15
+endif
 
 PRODUCT_KERNEL_ARCH := arm64
 PRODUCT_KERNEL_DTS ?= rk3399-sapphire-excavator-edp-avb
