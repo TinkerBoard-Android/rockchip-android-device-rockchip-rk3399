@@ -30,3 +30,23 @@ genfscon sysfs /devices/platform/fe3c0000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/fe380000.usb            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/usb@fe900000            u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/usb@fe800000            u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe310000.mmc/mmc_host/mmc2     u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/fe310000.mmc/mmc_host/mmc2/mmc2:0001/mmc2:0001:2/wakeup        u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fe320000.mmc/mmc_host/mmc0     u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/ff3c0000.i2c/i2c-0/0-001b/rk808-rtc/rtc/rtc0/alarmtimer.2.auto/wakeup  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff3d0000.i2c/i2c-4/4-0022/power_supply/tcpm-source-psy-4-0022  u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/ff3d0000.i2c/i2c-4/4-0022/power_supply/tcpm-source-psy-4-0022/wakeup3  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff770000.syscon/ff770000.syscon:usb2phy@e450/extcon    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff770000.syscon/ff770000.syscon:usb2phy@e450/uevent    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff770000.syscon/ff770000.syscon:usb2phy@e460/extcon    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff770000.syscon/ff770000.syscon:usb2phy@e460/uevent    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff970000.edp/extcon    u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff970000.edp/uevent    u:object_r:sysfs_extcon:s0
+
+genfscon sysfs /devices/platform/fe310000.mmc/mmc_host/mmc1/mmc1:0001/mmc1:0001:2/net/wlan0     u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/fe310000.mmc/mmc_host/mmc1/mmc1:0001/mmc1:0001:2/wakeup        u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fe320000.mmc/mmc_host/mmc2     u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/ff3c0000.i2c/i2c-0/0-0020/rk808-rtc/rtc/rtc0/alarmtimer.2.auto/wakeup  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff3d0000.i2c/i2c-4/4-0022/power_supply/tcpm-source-psy-4-0022/wakeup16 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/usb@fe900000/fe900000.usb/xhci-hcd.1.auto/usb2/2-1/2-1.4/wakeup        u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/fe3c0000.usb/usb3/3-1/3-1:1.0/host0/target0:0:0/0:0:0:0/wakeup u:object_r:sysfs_wakeup:s0
